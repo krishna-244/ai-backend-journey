@@ -40,7 +40,7 @@ def clean_services(raw: str | None) -> list[str]:
         return []
 
     
-    return [tags.strip().Lower() for tags in raw.split(",") if tags.split() ]
+    return [tags.strip().lower() for tags in raw.split(",") if tags.split() ]
 
 def parse_budget (raw: str | int | None) -> int:
     if raw is None :
