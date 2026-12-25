@@ -1,0 +1,58 @@
+[
+  {
+    "company": "<b>Dubai Hills</b>  Estates ",
+    "email": "AHMED@hills.ae ",
+    "phone": "+971 (50) 123-4567",
+    "budget": "$3,500",
+    "address": {"city": "  dubai "},
+    "note": "<p>Need  <b>RAG</b>   bot ASAP!</p>"
+  },
+  {
+    "company": "Dubai Hills Duplicate",
+    "email": "ahmed@hills.ae",
+    "phone": "+971 50 123 4567",
+    "budget": "3500",
+    "address": null,
+    "note": "Duplicate submission"
+  },
+  {
+    "company": "Marina   Heights",
+    "email": null,
+    "phone": "050-987-6543",
+    "budget": "2.5k",
+    "address": {"city": "dubai"},
+    "note": "Reach me at sales@marina.ae for CRM bot."
+  },
+  {
+    "company": "Palm  Studio ",
+    "email": "ops@palm.ae",
+    "phone": "invalid",
+    "budget": "AED 1,800",
+    "address": null,
+    "note": "Need lead qualifier<br>for WhatsApp"
+  },
+  {
+    "company": "Creek Homes",
+    "email": "team@creek.ae",
+    "phone": "+971 55 222 3333",
+    "budget": "N/A",
+    "address": {"city": "sharjah"},
+    "note": "Exploring options"
+  },
+  {
+    "company": "   ",
+    "email": "not-an-email",
+    "phone": "",
+    "budget": null,
+    "address": {},
+    "note": "   "
+  },
+  {
+    "company": "Oakley  Realty",
+    "email": "hello@oakley.ae",
+    "phone": "(052) 444 5566",
+    "budget": "4k",
+    "address": {"city": "abu dhabi"},
+    "note": "<div>Budget ready!</div>"
+  }
+]

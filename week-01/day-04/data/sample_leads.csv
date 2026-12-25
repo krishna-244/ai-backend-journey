@@ -1,0 +1,7 @@
+company,email,budget,services,urgent
+  dubai hills villas ,ahmed@hills.ae,"$3,500","rag, whatsapp-bot",yes
+  marina heights ,sales@marina.ae,2400,"chatbot, crm",yes
+   ,bad-email,TBD," , ",no
+palm studio,ops@palm.ae,,"rag, fastapi, agents",no
+creek homes,team@creek.ae,850,chatbot,no
+jumeirah realty,hi@jumeirah.ae,"1,800",rag,no

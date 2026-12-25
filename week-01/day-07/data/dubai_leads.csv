@@ -1,0 +1,11 @@
+company,email,phone,budget,services,urgent,note
+"<b>Dubai Hills</b> Estates","AHMED@hills.ae ","+971 (50) 123-4567","$3,500","rag, whatsapp-bot",yes,"<p>Need <b>3-bed villa</b> RAG bot!</p>"
+"Dubai Hills Dup","ahmed@hills.ae","+971 50 123 4567",3500,rag,yes,"Duplicate form submit"
+"Marina Heights","","050-987-6543",2.5k,"chatbot, crm",yes,"Email me at sales@marina.ae ASAP"
+"Palm Jumeirah Studio","ops@palm.ae",invalid,"AED 1,800","rag, fastapi",no,"Need lead qualifier<br>for WhatsApp"
+"Downtown Luxe","vip@downtown.ae","+971 52 888 9999",5k,"rag, whatsapp-bot, crm",yes,"Off-plan penthouse automation"
+"Creek Homes","team@creek.ae","+971 55 222 3333",N/A,chatbot,no,"Just exploring options"
+"   ","not-an-email","",TBD," , ",no,"   "
+"Jumeirah Bay","hello@jbay.ae","(054) 111-2233",900,chatbot,no,"Starter FAQ bot"
+"Oakley Realty","team@oakley.ae","056 444 7788","2,200","rag, crm",no,"Need CRM sync next quarter"
+"MARINA DUP","SALES@MARINA.AE","050-987-6543",2500,crm,yes,"Second inquiry"

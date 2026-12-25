@@ -1,0 +1,25 @@
+# Virtual environments & Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Accidental root-level venv inside day-04
+week-01/day-04/Include/
+week-01/day-04/Lib/
+week-01/day-04/Scripts/
+week-01/day-04/pyvenv.cfg
+
+# Generated output artifacts
+**/output/
+
+# Secrets & environment variables (CRITICAL!)
+.env
+.env.*
+!.env.example
+
+# Media & OS junk
+*.mp4
+*.mov
+.DS_Store
+Thumbs.db
